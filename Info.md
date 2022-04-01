@@ -30,7 +30,7 @@ Target society:
 ***
 
 
-Target:
+Goal:
 
 A starting point for newcomers to join, and to learn about the options and rules.
 
