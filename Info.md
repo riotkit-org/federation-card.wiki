@@ -1,7 +1,7 @@
 Roles:
-Frontend - @nnn161, @bartokopec
-CI, backend - @blackandred
-Content managment - ?
+- Frontend - @nnn161, @bartokopec
+- CI, backend - @blackandred
+- Content managment - ?
 
 
 ***
